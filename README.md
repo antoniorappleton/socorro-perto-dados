@@ -7,6 +7,7 @@ Mapas de chegada da app Socorro Perto (Garmin Connect IQ), servidos pelo GitHub 
 |---|---|
 | `index.json` | Lista dos mapas: id OSM, categoria, nome, posição e tamanho |
 | `m/<id>.txt` | Mapa de chegada (500 m à volta do destino) no formato SPM1, em base64 |
+| `c/<iy>_<ix>.json` | Locais mais próximos por categoria para cada quadrado de 0,02° (iy = floor(lat/0,02), ix = floor(lon/0,02)): até 8 por categoria, `[lat×1e5, lon×1e5, nome]` |
 | `t/<bytes>.txt` | Ficheiros de teste, para medir o tamanho máximo de uma resposta no relógio |
 
 Os ficheiros são gerados automaticamente. Não os edites à mão.
